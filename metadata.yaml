@@ -1,0 +1,9 @@
+name: astrbot_plugin_bailian_tts
+display_name: 阿里云百炼 TTS
+short_desc: 为 AstrBot 添加百炼及 Token Plan 文字转语音提供商。
+desc: 使用 Qwen-TTS 或 Qwen-Audio-TTS 合成语音，支持百炼按量调用和 Token Plan 套餐。
+version: 1.0.0
+author: W1
+repo: https://github.com/1972124398/astrbot_plugin_bailian_tts
+category: integration
+astrbot_version: ">=4.29.4,<5"

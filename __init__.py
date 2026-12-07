@@ -1,0 +1,1 @@
+"""AstrBot Bailian TTS plugin."""
